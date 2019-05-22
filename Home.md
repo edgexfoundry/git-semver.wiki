@@ -13,7 +13,7 @@ git checkout -b semver-bump origin/semver
 # Use vi/vim/nano/notepad/vscode or whatever your favorite text editor is.
 # This tool tries to be lenient but the less trailing whitespace in the form of
 # spaces, carriage returns and line-feeds the better (ideally none).
-vim master
+echo -n 0.1.0 > master
 
 # Add the file that you've changed to the index:
 git add master
