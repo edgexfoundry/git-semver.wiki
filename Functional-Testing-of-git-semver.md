@@ -180,4 +180,6 @@ git semver tag -force                 ----> test force tag the new version on sa
 ### References
 
 1. More readings on `git-semver` commands can be found [here](https://github.com/edgexfoundry/git-semver/blob/master/README.md).
-2. Sample PR to refer for functional tests: https://github.com/edgexfoundry/git-semver/pull/55
+2. Sample PRs to refer for functional tests: 
+     * https://github.com/edgexfoundry/git-semver/pull/55
+     * https://github.com/edgexfoundry/git-semver/pull/46
