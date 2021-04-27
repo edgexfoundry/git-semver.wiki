@@ -50,6 +50,7 @@ docker container run \
   -it \
   --env HTTP_PROXY \
   --env HTTPS_PROXY \
+  -e ALL_PROXY=socks5://proxy-us.intel.com:1080 \
   -e SEMVER_DEBUG=on \
   -v $PWD:/go/src/sandbox \
   -v ~/.ssh:/root/.ssh \
@@ -104,6 +105,7 @@ docker container run \
   -it \
   --env http_proxy \
   --env https_proxy \
+  -e ALL_PROXY=socks5://proxy-us.intel.com:1080 \
   -e SEMVER_DEBUG=on \
   -v $PWD:/go/src/sandbox \
   -v ~/.ssh:/root/.ssh \
@@ -177,4 +179,5 @@ git semver tag -force                 ----> test force tag the new version on sa
 
 ### References
 
-More readings on `git-semver` commands can be found [here](https://github.com/edgexfoundry/git-semver/blob/master/README.md).
+1. More readings on `git-semver` commands can be found [here](https://github.com/edgexfoundry/git-semver/blob/master/README.md).
+2. Sample PR to refer for functional tests: https://github.com/edgexfoundry/git-semver/pull/55
